@@ -1,0 +1,25 @@
+<svg width="400" height="480" viewBox="0 0 400 480" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Background -->
+  <rect width="400" height="480" fill="#F5F0E8"/>
+
+  <!-- 4-pointed star (FlowerIcon path, scaled and centered) -->
+  <g transform="translate(120, 60) scale(4)">
+    <path
+      d="M20 0C20 11.046 11.046 20 0 20C11.046 20 20 28.954 20 40C20 28.954 28.954 20 40 20C28.954 20 20 11.046 20 0Z"
+      fill="#C9A84C"
+    />
+  </g>
+
+  <!-- NORMA wordmark -->
+  <text
+    x="200"
+    y="430"
+    font-family="Georgia, 'Times New Roman', serif"
+    font-size="36"
+    font-weight="400"
+    letter-spacing="18"
+    fill="#8A8278"
+    text-anchor="middle"
+    dominant-baseline="middle"
+  >NORMA</text>
+</svg>
